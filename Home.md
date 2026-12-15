@@ -18,4 +18,4 @@ A window asks for your password. Type it and press OK.
 ## 3️⃣ Green lock? Done! 🎉
 <img src="step3.png" width="440" alt="Green lock: connected to Serbia">
 
-**To turn the VPN off:** click the connected country, then press **Stop**.
+**To turn the VPN off:** just press **Stop**.
